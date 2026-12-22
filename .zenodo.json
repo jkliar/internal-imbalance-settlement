@@ -1,0 +1,14 @@
+{
+  "title": "Internal imbalance settlement for renewable energy aggregators: simulation code",
+  "upload_type": "software",
+  "description": "Simulation code for the article \"Internal imbalance settlement for renewable energy aggregators: a Stackelberg pricing mechanism with buyer protection\". The repository contains an artificial input file. The measured photovoltaic data used in the article are confidential and are not included.",
+  "creators": [
+    {
+      "name": "Kim, Jangkyum",
+      "affiliation": "Sejong University",
+      "orcid": "0000-0002-2548-5214"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
